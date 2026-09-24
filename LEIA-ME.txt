@@ -1,0 +1,29 @@
+FORJA — diário de treino (app para Android, instalável pelo Chrome)
+
+COMO COLOCAR NO CELULAR (uma vez só, ~5 min, grátis)
+1. Crie uma conta em github.com (se não tiver).
+2. Clique em "+" > "New repository". Nome: forja. Marque "Public". Create.
+3. Na página do repositório: "uploading an existing file" > arraste TODOS os
+   arquivos desta pasta (index.html, app.js, exercises.js, style.css, sw.js,
+   manifest.webmanifest e os 3 ícones .png) > "Commit changes".
+4. Settings > Pages > em "Branch" escolha "main" e "/ (root)" > Save.
+   Em 1–2 min o endereço aparece: https://SEU-USUARIO.github.io/forja/
+5. No Android, abra esse endereço no Chrome > menu ⋮ > "Adicionar à tela
+   inicial" / "Instalar app". Pronto: ícone próprio, tela cheia e funciona offline.
+
+ATUALIZAR O APP
+Suba os arquivos novos no mesmo repositório (substituindo). O app se atualiza
+sozinho na próxima vez que abrir com internet (às vezes precisa abrir 2x).
+
+SEUS DADOS
+Ficam só no celular (armazenamento do Chrome para esse endereço).
+- Faça backup: Ajustes (engrenagem) > Exportar. Guarde o .json no Drive.
+- NÃO limpe "dados do site" desse endereço no Chrome sem ter backup.
+- Trocou de celular? Instale de novo e use Ajustes > Importar.
+
+CÁLCULOS
+- 1RM estimado: Epley  (carga × (1 + reps/30))
+- Densidade corporal: Jackson & Pollock 3 ou 7 dobras (fórmulas por sexo e idade)
+- % gordura: Siri (495/D − 450). Massa gorda = peso × %G; massa magra = peso − MG
+- IMC, RCE (cintura/altura) e RCQ (cintura/quadril)
+Configure sexo, ano de nascimento e altura em Ajustes antes de lançar dobras.
