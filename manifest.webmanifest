@@ -1,7 +1,7 @@
 {
-  "name": "Forja — Treino & Corpo",
+  "name": "Forja — Diário de treino",
   "short_name": "Forja",
-  "description": "Diário de treino, evolução de cargas e composição corporal",
+  "description": "Diário de treino simples: cargas, evolução e avaliação",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

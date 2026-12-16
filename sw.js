@@ -1,5 +1,5 @@
-// Forja — service worker: funciona offline e se atualiza sozinho em segundo plano
-const CACHE = 'forja-v1';
+// Forja — service worker: offline; atualiza em segundo plano. Mude CACHE a cada versão.
+const CACHE = 'forja-v2.0';
 const FILES = ['./', 'index.html', 'style.css', 'exercises.js', 'app.js', 'manifest.webmanifest',
   'icon-192.png', 'icon-512.png', 'icon-maskable-512.png'];
 self.addEventListener('install', e => {
